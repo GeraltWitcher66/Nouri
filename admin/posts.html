@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>مقالات | پنل مدیریت دکتر یوسف نوری</title>
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#08090d">
+  <link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/css/admin.css">
+</head>
+<body>
+<div class="admin">
+
+  <aside class="sidebar">
+    <a class="sidebar__brand" href="index.html" aria-label="پنل مدیریت — داشبورد">
+      <span class="sidebar__mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 3v18M3 12h18M12 12l2.8-4.6M12 12l-2.8 4.6"/><circle cx="12" cy="12" r="1.6" fill="currentColor" stroke="none"/></svg>
+      </span>
+      <span class="sidebar__name">دکتر یوسف نوری<small>Admin Panel</small></span>
+    </a>
+
+    <nav class="sidebar__nav" aria-label="منوی مدیریت">
+      <a class="nav-item" href="index.html">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.6"/><rect x="14" y="3" width="7" height="7" rx="1.6"/><rect x="3" y="14" width="7" height="7" rx="1.6"/><rect x="14" y="14" width="7" height="7" rx="1.6"/></svg>
+        <span>داشبورد</span>
+      </a>
+      <a class="nav-item is-active" href="posts.html" aria-current="page">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h8l5 5v13H6z"/><path d="M14 3v5h5"/><path d="M9 13h7M9 17h5"/></svg>
+        <span>مقالات</span>
+      </a>
+      <a class="nav-item" href="content.html">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l9 5-9 5-9-5 9-5z"/><path d="M3 13l9 5 9-5"/></svg>
+        <span>محتوای سایت</span>
+      </a>
+      <a class="nav-item" href="messages.html">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3.5 7l8.5 6 8.5-6"/></svg>
+        <span>پیام‌ها</span>
+        <span class="nav-item__badge">۵</span>
+      </a>
+      <a class="nav-item" href="settings.html">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h9M18 7h2M4 17h2M11 17h9"/><circle cx="16" cy="7" r="2.2"/><circle cx="8" cy="17" r="2.2"/></svg>
+        <span>تنظیمات</span>
+      </a>
+    </nav>
+
+    <div class="sidebar__foot">
+      <div class="sidebar__user">
+        <span class="avatar" aria-hidden="true">ی‌ن</span>
+        <span>
+          <strong>دکتر یوسف نوری</strong>
+          <span>مدیر سایت</span>
+        </span>
+      </div>
+      <a class="sidebar__view" href="../index.html">مشاهده سایت ↗</a>
+    </div>
+  </aside>
+
+  <div class="main">
+    <header class="topbar">
+      <div class="topbar__title">
+        <h1>مقالات</h1>
+        <span class="topbar__crumb">مدیریت محتوا · ۸ مقاله</span>
+      </div>
+      <div class="topbar__right">
+        <label class="search">
+          <span class="sr-only">جستجو در مقالات</span>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.6-3.6"/></svg>
+          <input type="search" placeholder="جستجوی عنوان مقاله…">
+        </label>
+        <a class="btn btn--gold" href="post-edit.html">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+          مقاله تازه
+        </a>
+      </div>
+    </header>
+
+    <main class="content">
+
+      <div class="page-head">
+        <div>
+          <h2>همه مقالات</h2>
+          <p>مقاله‌ها بر اساس تاریخ انتشار مرتب شده‌اند.</p>
+        </div>
+        <div class="chips" role="group" aria-label="فیلتر وضعیت">
+          <button class="chip" type="button" aria-pressed="true">همه</button>
+          <button class="chip" type="button" aria-pressed="false">منتشرشده</button>
+          <button class="chip" type="button" aria-pressed="false">پیش‌نویس</button>
+          <button class="chip" type="button" aria-pressed="false">زمان‌بندی</button>
+        </div>
+      </div>
+
+      <section class="panel">
+        <div class="panel__body panel__body--flush">
+          <table class="table">
+            <thead>
+              <tr>
+                <th>مقاله</th>
+                <th>دسته‌بندی</th>
+                <th>وضعیت</th>
+                <th>تاریخ</th>
+                <th><span class="sr-only">عملیات</span></th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>
+                  <div class="cell-title">
+                    <img src="../assets/img/covers/data-architecture-ai-governance.svg" alt="" width="56" height="36">
+                    <span>
+                      <strong>معماری داده و هوش مصنوعی در حکمرانی</strong>
+                      <span class="cell-sub">/blog/data-architecture-ai-governance</span>
+                    </span>
+                  </div>
+                </td>
+                <td>حکمرانی هوشمند</td>
+                <td><span class="pill pill--live">منتشرشده</span></td>
+                <td>۳۰ آبان ۱۴۰۵</td>
+                <td>
+                  <div class="row-actions">
+                    <a href="post-edit.html" aria-label="ویرایش مقاله"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h4l10-10-4-4L4 16v4z"/><path d="M14 6l4 4"/></svg></a>
+                    <a href="../blog/post.html?slug=data-architecture-ai-governance" aria-label="دیدن مقاله"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6S2 12 2 12z"/><circle cx="12" cy="12" r="2.6"/></svg></a>
+                  </div>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <div class="cell-title">
+                    <img src="../assets/img/covers/ai-to-organizational-intelligence.svg" alt="" width="56" height="36">
+                    <span>
+                      <strong>از هوش مصنوعی به هوش سازمانی؛ نقشه راه</strong>
+                      <span class="cell-sub">/blog/ai-to-organizational-intelligence</span>
+                    </span>
+                  </div>
+                </td>
+                <td>هوش مصنوعی</td>
+                <td><span class="pill pill--live">منتشرشده</span></td>
+                <td>۱۸ مهر ۱۴۰۵</td>
+                <td>
+                  <div class="row-actions">
+                    <a href="post-edit.html" aria-label="ویرایش مقاله"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h4l10-10-4-4L4 16v4z"/><path d="M14 6l4 4"/></svg></a>
+                    <a href="../blog/post.html?slug=ai-to-organizational-intelligence" aria-label="دیدن مقاله"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6S2 12 2 12z"/><circle cx="12" cy="12" r="2.6"/></svg></a>
+                  </div>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <div class="cell-title">
+                    <img src="../assets/img/covers/open-data-smart-governance.svg" alt="" width="56" height="36">
+                    <span>
+                      <strong>آمار باز و حکمرانی هوشمند</strong>
+                      <span class="cell-sub">/blog/open-data-smart-governance</span>
+                    </span>
+                  </div>
+                </td>
+                <td>حکمرانی هوشمند</td>
+                <td><span class="pill pill--sched">زمان‌بندی</span></td>
+                <td>۲۲ آذر ۱۴۰۵</td>
+                <td>
+                  <div class="row-actions">
+                    <a href="post-edit.html" aria-label="ویرایش مقاله"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h4l10-10-4-4L4 16v4z"/><path d="M14 6l4 4"/></svg></a>
+                    <a href="../blog/post.html?slug=open-data-smart-governance" aria-label="دیدن مقاله"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6S2 12 2 12z"/><circle cx="12" cy="12" r="2.6"/></svg></a>
+                  </div>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <div class="cell-title">
+                    <img src="../assets/img/covers/ai-regulation-framework.svg" alt="" width="56" height="36">
+                    <span>
+                      <strong>چارچوب مقررات‌گذاری هوش مصنوعی</strong>
+                      <span class="cell-sub">/blog/ai-regulation-framework</span>
+                    </span>
+                  </div>
+                </td>
+                <td>هوش مصنوعی</td>
+                <td><span class="pill pill--live">منتشرشده</span></td>
+                <td>۱۴ مرداد ۱۴۰۵</td>
+                <td>
+                  <div class="row-actions">
+                    <a href="post-edit.html" aria-label="ویرایش مقاله"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h4l10-10-4-4L4 16v4z"/><path d="M14 6l4 4"/></svg></a>
+                    <a href="../blog/post.html?slug=ai-regulation-framework" aria-label="دیدن مقاله"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6S2 12 2 12z"/><circle cx="12" cy="12" r="2.6"/></svg></a>
+                  </div>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <div class="cell-title">
+                    <img src="../assets/img/covers/smart-tourism-integrated-experience.svg" alt="" width="56" height="36">
+                    <span>
+                      <strong>گردشگری هوشمند و تجربه یکپارچه</strong>
+                      <span class="cell-sub">/blog/smart-tourism-integrated-experience</span>
+                    </span>
+                  </div>
+                </td>
+                <td>گردشگری</td>
+                <td><span class="pill pill--live">منتشرشده</span></td>
+                <td>۹ فروردین ۱۴۰۵</td>
+                <td>
+                  <div class="row-actions">
+                    <a href="post-edit.html" aria-label="ویرایش مقاله"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h4l10-10-4-4L4 16v4z"/><path d="M14 6l4 4"/></svg></a>
+                    <a href="../blog/post.html?slug=smart-tourism-integrated-experience" aria-label="دیدن مقاله"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6S2 12 2 12z"/><circle cx="12" cy="12" r="2.6"/></svg></a>
+                  </div>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <div class="cell-title">
+                    <span class="badge-soft" style="width:56px;height:36px;display:grid;place-items:center;flex:none">بدون کاور</span>
+                    <span>
+                      <strong>اقتصاد دانش‌بنیان؛ پیش‌نویس ناتمام</strong>
+                      <span class="cell-sub">/blog/knowledge-economy-draft</span>
+                    </span>
+                  </div>
+                </td>
+                <td>اقتصاد آینده</td>
+                <td><span class="pill pill--draft">پیش‌نویس</span></td>
+                <td>به‌روزرسانی: ۲ آذر</td>
+                <td>
+                  <div class="row-actions">
+                    <a href="post-edit.html" aria-label="ویرایش مقاله"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h4l10-10-4-4L4 16v4z"/><path d="M14 6l4 4"/></svg></a>
+                    <button type="button" aria-label="حذف مقاله"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M9 7V4h6v3M7 7l1 13h8l1-13"/></svg></button>
+                  </div>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="pager">
+          <span>نمایش ۱ تا ۶ از ۸ مقاله</span>
+          <div class="pager__pages" aria-label="صفحه‌بندی">
+            <a href="#" aria-disabled="true">›</a>
+            <a href="#" aria-current="page">۱</a>
+            <a href="#">۲</a>
+            <a href="#">‹</a>
+          </div>
+        </div>
+      </section>
+
+    </main>
+  </div>
+</div>
+</body>
+</html>
