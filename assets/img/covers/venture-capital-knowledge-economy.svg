@@ -1,4 +1,32 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img">
 <title>venture-capital-knowledge-economy</title>
-<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#101018"/><stop offset="1" stop-color="#040407"/></linearGradient><radialGradient id="glow" cx="70%" cy="25%" r="70%"><stop offset="0" stop-color="#6ee7a8" stop-opacity=".28"/><stop offset="1" stop-color="#6ee7a8" stop-opacity="0"/></radialGradient><linearGradient id="area" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6ee7a8" stop-opacity=".3"/><stop offset="1" stop-color="#6ee7a8" stop-opacity="0"/></linearGradient></defs><rect width="1200" height="675" fill="url(#bg)"/><rect width="1200" height="675" fill="url(#glow)"/><g stroke="#6ee7a8" stroke-opacity=".055" stroke-width="1"><path d="M80 0V675"/><path d="M160 0V675"/><path d="M240 0V675"/><path d="M320 0V675"/><path d="M400 0V675"/><path d="M480 0V675"/><path d="M560 0V675"/><path d="M640 0V675"/><path d="M720 0V675"/><path d="M800 0V675"/><path d="M880 0V675"/><path d="M960 0V675"/><path d="M1040 0V675"/><path d="M1120 0V675"/><path d="M0 75H1200"/><path d="M0 150H1200"/><path d="M0 225H1200"/><path d="M0 300H1200"/><path d="M0 375H1200"/><path d="M0 450H1200"/><path d="M0 525H1200"/><path d="M0 600H1200"/></g><path d="M120 580H1080" stroke="#6ee7a8" stroke-width="2" stroke-opacity=".8"/><path d="M120 580V120" stroke="#6ee7a8" stroke-width="2" stroke-opacity=".5"/><g stroke="#6ee7a8" stroke-opacity=".2" stroke-width="1.4"><path d="M130 520H1070" stroke-dasharray="6 10"/><path d="M130 420H1070" stroke-dasharray="6 10"/><path d="M130 320H1070" stroke-dasharray="6 10"/><path d="M130 220H1070" stroke-dasharray="6 10"/></g><path d="M160 508L280 458L400 417L520 431L640 347L760 342L880 254L1000 236L1000 580H160Z" fill="url(#area)"/><path d="M160 508L280 458L400 417L520 431L640 347L760 342L880 254L1000 236" fill="none" stroke="#6ee7a8" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="160" cy="508" r="6" fill="#0a0a0f" stroke="#6ee7a8" stroke-width="2.4"/><circle cx="400" cy="417" r="6" fill="#0a0a0f" stroke="#6ee7a8" stroke-width="2.4"/><circle cx="640" cy="347" r="6" fill="#0a0a0f" stroke="#6ee7a8" stroke-width="2.4"/><circle cx="880" cy="254" r="6" fill="#0a0a0f" stroke="#6ee7a8" stroke-width="2.4"/><rect x="118" y="150" width="9" height="30" rx="3" fill="#6ee7a8" fill-opacity=".5"/><rect x="140" y="150" width="9" height="30" rx="3" fill="#6ee7a8" fill-opacity=".5"/><rect x="0" y="672" width="1200" height="3" fill="#6ee7a8" fill-opacity=".5"/>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#101018"/><stop offset="1" stop-color="#040407"/></linearGradient>
+  <radialGradient id="glow" cx="76%" cy="22%" r="72%"><stop offset="0" stop-color="#d4a03c" stop-opacity=".30"/><stop offset="1" stop-color="#d4a03c" stop-opacity="0"/></radialGradient>
+  <linearGradient id="area" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d4a03c" stop-opacity=".30"/><stop offset="1" stop-color="#d4a03c" stop-opacity="0"/></linearGradient>
+</defs>
+<rect width="1200" height="675" fill="url(#bg)"/>
+<rect width="1200" height="675" fill="url(#glow)"/>
+<g stroke="#d4a03c" stroke-opacity=".045" stroke-width="1">
+  <path d="M80 0V675M160 0V675M240 0V675M320 0V675M400 0V675M480 0V675M560 0V675M640 0V675M720 0V675M800 0V675M880 0V675M960 0V675M1040 0V675M1120 0V675"/>
+  <path d="M0 75H1200M0 150H1200M0 225H1200M0 300H1200M0 375H1200M0 450H1200M0 525H1200M0 600H1200"/>
+</g>
+
+<g stroke="#d4a03c" stroke-opacity=".18" stroke-width="1.2" stroke-dasharray="5 9">
+  <path d="M120 470H1080"/><path d="M120 380H1080"/><path d="M120 290H1080"/>
+</g>
+<path d="M120.0 560L120.0 511.0L257.1 499.0L394.3 470.0L531.4 408.0L668.6 386.0L805.7 337.0L942.9 312.0L1080.0 289.0L1080.0 560Z" fill="url(#area)"/>
+<path d="M120.0 511.0L257.1 499.0L394.3 470.0L531.4 408.0L668.6 386.0L805.7 337.0L942.9 312.0L1080.0 289.0" fill="none" stroke="#d4a03c" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M120.0 487.0L257.1 490.0L394.3 422.0L531.4 417.0L668.6 339.0L805.7 364.0L942.9 338.0L1080.0 304.0" fill="none" stroke="#d4a03c" stroke-width="1.7" stroke-opacity=".30"/><path d="M120.0 479.0L257.1 463.0L394.3 394.0L531.4 391.0L668.6 321.0L805.7 342.0L942.9 279.0L1080.0 222.0" fill="none" stroke="#d4a03c" stroke-width="1.7" stroke-opacity=".22"/>
+<path d="M190 441.0V527.0" stroke="#d4a03c" stroke-width="1.4" stroke-opacity=".65"/><rect x="182" y="455.0" width="16" height="58" rx="2" fill="#d4a03c" fill-opacity=".32" stroke="#d4a03c" stroke-opacity=".8"/><path d="M340 446.0V558.0" stroke="#00c2e0" stroke-width="1.4" stroke-opacity=".65"/><rect x="332" y="460.0" width="16" height="84" rx="2" fill="#00c2e0" fill-opacity=".32" stroke="#00c2e0" stroke-opacity=".8"/><path d="M490 495.5V580.5" stroke="#00c2e0" stroke-width="1.4" stroke-opacity=".65"/><rect x="482" y="509.5" width="16" height="57" rx="2" fill="#00c2e0" fill-opacity=".32" stroke="#00c2e0" stroke-opacity=".8"/><path d="M640 420.5V521.5" stroke="#d4a03c" stroke-width="1.4" stroke-opacity=".65"/><rect x="632" y="434.5" width="16" height="73" rx="2" fill="#d4a03c" fill-opacity=".32" stroke="#d4a03c" stroke-opacity=".8"/><path d="M790 433.5V498.5" stroke="#00c2e0" stroke-width="1.4" stroke-opacity=".65"/><rect x="782" y="447.5" width="16" height="37" rx="2" fill="#00c2e0" fill-opacity=".32" stroke="#00c2e0" stroke-opacity=".8"/><path d="M940 472.5V567.5" stroke="#00c2e0" stroke-width="1.4" stroke-opacity=".65"/><rect x="932" y="486.5" width="16" height="67" rx="2" fill="#00c2e0" fill-opacity=".32" stroke="#00c2e0" stroke-opacity=".8"/>
+<path d="M980 210l70-70M1050 140h-42M1050 140v42" fill="none" stroke="#d4a03c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="120.0" cy="511" r="5.5" fill="#d4a03c"/>
+<circle cx="531.4285714285714" cy="408" r="5.5" fill="#d4a03c"/>
+<circle cx="1080.0" cy="289" r="5.5" fill="#d4a03c"/>
+<path d="M120 560H1080" stroke="#d4a03c" stroke-width="2.4" stroke-opacity=".8"/>
+<path d="M120 560V120" stroke="#d4a03c" stroke-width="1.8" stroke-opacity=".5"/>
+<text x="120" y="176" font-family="Tahoma, 'Segoe UI', sans-serif" font-size="20" letter-spacing="4" fill="#d4a03c" fill-opacity=".64">INVESTMENT</text>
+<text x="120" y="206" font-family="Tahoma, 'Segoe UI', sans-serif" font-size="13" letter-spacing="3" fill="#d4a03c" fill-opacity=".4">GROWTH</text>
+
+<rect x="0" y="672" width="1200" height="3" fill="#d4a03c" fill-opacity=".55"/>
 </svg>

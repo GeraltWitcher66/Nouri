@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 56" width="200" height="56" role="img">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 184 56" width="184" height="56" role="img">
 <title>آرمان گستر</title>
-<rect x="2" y="7" width="44" height="44" rx="12" fill="#c08a3e" fill-opacity=".16" stroke="#c08a3e" stroke-opacity=".3"/>
-<g transform="translate(-2 1)" fill="none" stroke="#c08a3e" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M8 44V26a18 18 0 0136 0v18"/><path d="M17 44V30M35 44V30"/><path d="M8 44h36"/></g>
-<text x="56" y="37" font-family="Vazirmatn, Tahoma, Segoe UI, sans-serif" font-size="25" font-weight="700" fill="#c08a3e">آرمان گستر</text>
+<rect x="2" y="6" width="44" height="44" rx="12" fill="#c08a3e" fill-opacity=".14" stroke="#c08a3e" stroke-opacity=".34"/>
+<g transform="translate(0 1)" fill="none" stroke="#c08a3e" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M8 41V25a16 16 0 0132 0v16"/><path d="M16 41V29M32 41V29"/><path d="M5 41h38"/><path d="M12 17h24"/></g>
+<text x="56" y="37" font-family="Vazirmatn, Tahoma, 'Segoe UI', sans-serif" font-size="22" font-weight="700" fill="#c08a3e">آرمان گستر</text>
 </svg>

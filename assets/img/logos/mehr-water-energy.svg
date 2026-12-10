@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 56" width="200" height="56" role="img">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 184 56" width="184" height="56" role="img">
 <title>مهر آب و انرژی</title>
-<rect x="2" y="7" width="44" height="44" rx="12" fill="#c96f1e" fill-opacity=".16" stroke="#c96f1e" stroke-opacity=".3"/>
-<g transform="translate(-2 1)" fill="none" stroke="#c96f1e" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M26 4c9 11 13 18 13 24a13 13 0 01-26 0c0-6 4-13 13-24z"/><path d="M28 22l-8 11h7l-3 10 9-13h-7z"/></g>
-<text x="56" y="37" font-family="Vazirmatn, Tahoma, Segoe UI, sans-serif" font-size="25" font-weight="700" fill="#c96f1e">مهر آب و انرژی</text>
+<rect x="2" y="6" width="44" height="44" rx="12" fill="#3aa0d8" fill-opacity=".14" stroke="#3aa0d8" stroke-opacity=".34"/>
+<g transform="translate(0 1)" fill="none" stroke="#3aa0d8" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M24 6c5 7 10 12 10 18a10 10 0 01-20 0c0-6 5-11 10-18z"/><path d="M19 25c0 3 2 5 5 5"/><path d="M37 10l2 2M39 8l-2 2M7 10l2-2M9 12L7 10"/></g>
+<text x="56" y="37" font-family="Vazirmatn, Tahoma, 'Segoe UI', sans-serif" font-size="22" font-weight="700" fill="#3aa0d8">مهر آب و انرژی</text>
 </svg>
