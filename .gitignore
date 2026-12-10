@@ -1,0 +1,10 @@
+# Client raw reference files (never published)
+Content/
+content/
+
+# Tooling / OS
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+node_modules/

@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>مقالات | دکتر یوسف نوری</title>
+  <meta name="description" content="یادداشت‌ها و مقالات دکتر یوسف نوری درباره هوش مصنوعی و تحول دیجیتال، حکمرانی هوشمند، اقتصاد آینده و گردشگری پایدار.">
+  <link rel="canonical" href="https://example.com/blog/">
+  <meta name="theme-color" content="#050507">
+  <meta name="color-scheme" content="dark light">
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="fa_IR">
+  <meta property="og:site_name" content="دکتر یوسف نوری">
+  <meta property="og:title" content="مقالات | دکتر یوسف نوری">
+  <meta property="og:description" content="یادداشت‌هایی درباره حکمرانی هوشمند، هوش مصنوعی، اقتصاد آینده و گردشگری پایدار.">
+  <meta property="og:url" content="https://example.com/blog/">
+  <meta property="og:image" content="https://example.com/assets/img/og-cover.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="مقالات | دکتر یوسف نوری">
+  <meta name="twitter:description" content="یادداشت‌هایی درباره حکمرانی هوشمند، هوش مصنوعی، اقتصاد آینده و گردشگری پایدار.">
+  <meta name="twitter:image" content="https://example.com/assets/img/og-cover.jpg">
+
+  <link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="../assets/img/icon-192.png" sizes="192x192" type="image/png">
+  <link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
+  <link rel="manifest" href="../site.webmanifest">
+
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem("noori-theme") || "dark";
+        document.documentElement.setAttribute("data-theme", t === "light" ? "light" : "dark");
+        var m = document.querySelector('meta[name="theme-color"]');
+        if (m) m.setAttribute("content", t === "light" ? "#ffffff" : "#050507");
+      } catch (e) {
+        document.documentElement.setAttribute("data-theme", "dark");
+      }
+    })();
+  </script>
+
+  <link rel="preload" href="../assets/fonts/vazirmatn-400.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../assets/fonts/vazirmatn-900.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../assets/css/main.css">
+</head>
+<body data-base="../">
+
+<!-- partial:header (same markup as index.html; only hrefs change for the /blog/ folder) -->
+<a class="skip-link" href="#main">رفتن به محتوای اصلی</a>
+<header class="site-header">
+  <div class="wrap site-header__bar">
+    <a class="brand" href="../index.html" aria-label="دکتر یوسف نوری — صفحه اصلی">
+      <span class="brand__mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 3v18M3 12h18M12 12l2.8-4.6M12 12l-2.8 4.6"/><circle cx="12" cy="12" r="1.6" fill="currentColor" stroke="none"/></svg>
+      </span>
+      <span class="brand__name">دکتر یوسف نوری<small>Governance Architect</small></span>
+    </a>
+
+    <nav class="main-nav" aria-label="ناوبری اصلی">
+      <a href="../index.html#expertise">حوزه‌های تخصصی</a>
+      <a href="../index.html#clients">مشتریان</a>
+      <a href="./" class="is-active" aria-current="page">مقالات</a>
+      <a href="../index.html#contact">تماس</a>
+    </nav>
+
+    <div class="header-actions">
+      <button class="lang-pill" id="lang-pill" type="button" aria-disabled="true">
+        <span aria-hidden="true">FA | EN</span>
+        <span class="visually-hidden">نسخه انگلیسی</span>
+        <span class="lang-pill__tip" role="status">نسخه انگلیسی به‌زودی</span>
+      </button>
+      <span class="visually-hidden" id="lang-note" role="status" aria-live="polite"></span>
+      <button class="icon-btn" type="button" data-theme-toggle aria-pressed="false" aria-label="تغییر تم">
+        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2v2.4M12 19.6V22M2 12h2.4M19.6 12H22M4.9 4.9l1.7 1.7M17.4 17.4l1.7 1.7M19.1 4.9l-1.7 1.7M6.6 17.4l-1.7 1.7"/></svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 019.5 4a8.5 8.5 0 1010.5 10.5z"/></svg>
+      </button>
+      <button class="icon-btn hamburger" id="nav-open" type="button" aria-expanded="false" aria-controls="nav-drawer" aria-label="باز کردن منو">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="drawer-overlay" id="drawer-overlay" aria-hidden="true"></div>
+<aside class="nav-drawer" id="nav-drawer" aria-label="منوی موبایل" aria-hidden="true">
+  <div class="nav-drawer__head">
+    <span class="brand__name">منو</span>
+    <button class="icon-btn" id="nav-close" type="button" aria-label="بستن منو">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+  </div>
+  <a href="../index.html#expertise">حوزه‌های تخصصی</a>
+  <a href="../index.html#clients">مشتریان</a>
+  <a href="./" class="is-active">مقالات</a>
+  <a href="../index.html#contact">تماس</a>
+  <div class="nav-drawer__foot">معماری آینده از امروز</div>
+</aside>
+<!-- /partial:header -->
+
+<main id="main">
+  <section class="page-hero">
+    <div class="wrap">
+      <nav aria-label="مسیر صفحه">
+        <ol class="breadcrumb">
+          <li><a href="../index.html">خانه</a></li>
+          <li aria-current="page">مقالات</li>
+        </ol>
+      </nav>
+      <h1>مقالات</h1>
+      <p>یادداشت‌هایی درباره هوش مصنوعی، حکمرانی هوشمند، اقتصاد آینده و گردشگری پایدار. بر اساس عنوان، خلاصه یا برچسب جستجو کنید.</p>
+    </div>
+  </section>
+
+  <section class="wrap blog-index" id="posts" aria-labelledby="posts-title">
+    <h2 class="visually-hidden" id="posts-title">فهرست مقالات</h2>
+
+    <div class="blog-tools">
+      <div class="search">
+        <label class="visually-hidden" for="post-search">جستجوی مقاله</label>
+        <input id="post-search" type="search" placeholder="جستجو در عنوان، خلاصه یا برچسب…" autocomplete="off">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M16.5 16.5L21 21"/></svg>
+      </div>
+      <p class="result-count" id="result-count" role="status" aria-live="polite"></p>
+    </div>
+
+    <div class="chips" id="category-chips" role="group" aria-label="فیلتر دسته‌بندی"></div>
+
+    <!-- cards are rendered by blog.js from data/posts.json (Blade: @foreach($posts)) -->
+    <div class="cards blog-index__grid" id="post-grid"></div>
+
+    <nav class="pagination" id="pagination" aria-label="صفحه‌بندی مقالات"></nav>
+    <noscript><p class="empty">برای نمایش مقالات، جاوااسکریپت را فعال کنید.</p></noscript>
+  </section>
+</main>
+
+<!-- partial:footer -->
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer__grid">
+      <div class="footer__brand">
+        <a class="brand" href="../index.html">
+          <span class="brand__mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 3v18M3 12h18M12 12l2.8-4.6M12 12l-2.8 4.6"/><circle cx="12" cy="12" r="1.6" fill="currentColor" stroke="none"/></svg>
+          </span>
+          <span class="brand__name">دکتر یوسف نوری<small>Governance Architect</small></span>
+        </a>
+        <p>معماری آینده از امروز — طراحی سیستم‌های پیچیده حکمرانی، سیاست‌گذاری و اقتصاد آینده.</p>
+      </div>
+
+      <div class="footer__col">
+        <h2>دسترسی سریع</h2>
+        <ul>
+          <li><a href="../index.html#expertise">حوزه‌های تخصصی</a></li>
+          <li><a href="../index.html#clients">مشتریان</a></li>
+          <li><a href="./">مقالات</a></li>
+          <li><a href="../index.html#contact">تماس</a></li>
+        </ul>
+      </div>
+
+      <div class="footer__col">
+        <h2>ارتباط</h2>
+        <ul style="margin-bottom:14px">
+          <li><a data-contact-email href="mailto:info@example.com" dir="ltr">info@example.com</a></li>
+        </ul>
+        <div class="social" data-social aria-label="شبکه‌های اجتماعی"></div>
+      </div>
+    </div>
+
+    <div class="footer__bottom">
+      <span>© <span data-jalali-year>۱۴۰۵</span> دکتر یوسف نوری — همه حقوق محفوظ است.</span>
+      <span>طراحی و توسعه: نسخه پیش‌نمایش</span>
+    </div>
+  </div>
+</footer>
+<!-- /partial:footer -->
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Blog",
+  "@id": "https://example.com/blog/",
+  "name": "مقالات دکتر یوسف نوری",
+  "inLanguage": "fa-IR",
+  "url": "https://example.com/blog/",
+  "description": "یادداشت‌ها درباره هوش مصنوعی، حکمرانی هوشمند، اقتصاد آینده و گردشگری پایدار.",
+  "author": { "@type": "Person", "name": "دکتر یوسف نوری", "url": "https://example.com/" }
+}
+</script>
+
+<script type="module" src="../assets/js/main.js"></script>
+<script type="module" src="../assets/js/blog.js"></script>
+</body>
+</html>

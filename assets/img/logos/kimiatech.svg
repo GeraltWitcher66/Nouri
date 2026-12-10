@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 190 40" width="190" height="40" role="img" aria-label="KimiaTech">
+<g color="#8f6cc4"><g transform="translate(2,2)"><circle cx="18" cy="18" r="5" fill="currentColor"/><ellipse cx="18" cy="18" rx="13" ry="6" fill="none" stroke="currentColor" stroke-width="2" transform="rotate(45 18 18)"/><ellipse cx="18" cy="18" rx="13" ry="6" fill="none" stroke="currentColor" stroke-width="2" transform="rotate(-45 18 18)"/></g></g>
+<text x="46" y="25" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" letter-spacing=".2" fill="#8f6cc4">KimiaTech</text>
+</svg>

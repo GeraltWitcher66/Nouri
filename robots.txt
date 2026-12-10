@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /assets/
+Disallow: /*?edit=1
+
+Sitemap: https://example.com/sitemap.xml

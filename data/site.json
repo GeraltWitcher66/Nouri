@@ -1,0 +1,41 @@
+{
+  "name": "دکتر یوسف نوری",
+  "brand_line": "معماری آینده از امروز",
+  "title": "معمار حکمرانی و مشاور ارشد پروژه‌های ملی و بین‌المللی",
+  "tagline": "طراحی سیستم‌های پیچیده سیاست‌گذاری، حکمرانی هوشمند و اقتصاد آینده.",
+  "hero": {
+    "eyebrow": "Governance Architect · Senior Consultant",
+    "title": "دکتر یوسف نوری",
+    "role": "معمار حکمرانی و مشاور ارشد پروژه‌های ملی و بین‌المللی.",
+    "bullets": [
+      "طراحی و پیاده‌سازی سیستم‌های پیچیده سیاست‌گذاری با رویکرد آینده‌نگرانه",
+      "اجرای فناوری‌های نوین در ساختار حکمرانی سازمان",
+      "مشاوره استراتژیک برای نهادها و سازمان‌های ملی و بین‌المللی"
+    ],
+    "tags": {
+      "top": "Welcome to the Future",
+      "bottom": "Future Design From Today"
+    }
+  },
+  "heroBg": {
+    "dark": "assets/img/hero-dark.webp",
+    "light": "assets/img/world-map.svg"
+  },
+  "bottomBg": {
+    "dark": "assets/img/hands-bg.webp",
+    "light": "assets/img/hands-bg.webp"
+  },
+  "contact": {
+    "email": "info@example.com",
+    "email_note": "این ایمیل نمونه است و باید در data/site.json جایگزین شود."
+  },
+  "social": [
+    { "name": "لینکدین", "icon": "linkedin", "url": "https://www.linkedin.com/" },
+    { "name": "تلگرام", "icon": "telegram", "url": "https://telegram.org/" },
+    { "name": "ایمیل", "icon": "mail", "url": "mailto:info@example.com" }
+  ],
+  "seo": {
+    "site_url": "https://example.com",
+    "default_description": "دکتر یوسف نوری، معمار حکمرانی و مشاور ارشد پروژه‌های ملی و بین‌المللی در حوزه هوش مصنوعی، حکمرانی هوشمند، اقتصاد آینده و گردشگری پایدار."
+  }
+}
