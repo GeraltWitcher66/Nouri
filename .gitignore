@@ -2,6 +2,9 @@
 Content/
 content/
 
+# Local QA screenshots
+_qa/
+
 # Tooling / OS
 .DS_Store
 Thumbs.db

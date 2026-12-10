@@ -10,7 +10,7 @@ Static design preview of Dr. Yousef Noori's personal site. No build step, no bac
 ## ۱. ساختار فایل‌ها
 
 ```
-index.html                 صفحه اصلی (هدر → هیرو → تخصص → مشتریان → تماس → فوتر)
+index.html                 صفحه اصلی (هدر → هیرو → تخصص → درباره → مشتریان → نظر کارفرمایان → تماس → فوتر)
 blog/index.html            فهرست مقالات + جستجو + فیلتر + صفحه‌بندی
 blog/post.html?slug=...    مقاله تک (فهرست مطالب، اشتراک‌گذاری، مقالات مرتبط)
 404.html                   صفحه خطا
@@ -20,6 +20,7 @@ assets/js/theme.js         تم تیره/روشن + localStorage
 assets/js/main.js          رندر JSON، منوی موبایل، مارکی، انیمیشن دست‌ها، پنل ?edit=1
 assets/js/blog.js          فهرست و مقاله تک
 assets/js/contact.js       فرم تماس + تأیید ایمیل (mock) + قرارداد API
+assets/js/analytics.js     قلاب آمار بازدید و رویدادها (پیش‌فرض خاموش)
 
 assets/img/                تصاویر بهینه (webp + fallback)، لوگوها، کاورها، آیکون‌ها
 assets/fonts/              وزیرمتن ۴۰۰/۵۰۰/۷۰۰/۹۰۰ (self-host)
@@ -158,11 +159,44 @@ transport.verifyCode(email, code) // preview: mock → Laravel: POST /contact/ve
 
 ---
 
+## ۷.۵ آمار بازدید و رویدادها
+
+`assets/js/analytics.js` یک قلاب آماده است و **پیش‌فرض خاموش** می‌ماند؛ تا وقتی `provider` و `siteId` خالی باشند، هیچ داده‌ای جایی فرستاده نمی‌شود. برای فعال کردن، فقط ابتدای همان فایل را پر کنید:
+
+```js
+const CONFIG = {
+  provider: "plausible",   // یا "umami" یا "cloudflare"
+  siteId: "your-domain.com",
+  scriptHost: "",          // فقط برای Umami خودمیزبان
+};
+```
+
+رویدادهای ثبت‌شده:
+
+| رویداد | کجا |
+|---|---|
+| `cta_expertise`, `cta_contact`, `cta_about` | دکمه‌های فراخوان (با `data-track` در HTML) |
+| `email_click` | لینک ایمیل در بخش تماس |
+| `contact_error`, `contact_step1`, `contact_sent`, `contact_resend` | مسیر فرم تماس |
+| `post_open` | باز شدن صفحه هر مقاله |
+
+هر اسکریپت دیگر می‌تواند بدون import رویداد بفرستد:
+
+```js
+document.dispatchEvent(new CustomEvent("noori:track", {
+  detail: { name: "my_event", props: { key: "value" } },
+}));
+```
+
+برای دیدن رویدادها در کنسول بدون هیچ سرویس خارجی: `?analytics=1` را به آدرس اضافه کنید.
+
 ## ۸. محدودیت‌های این مرحله
 
 - فرم تماس فقط mock است؛ ایمیلی ارسال نمی‌شود.
 - مقالات و حوزه‌ها با JS رندر می‌شوند (برای SEO نهایی در Blade سمت سرور رندر شوند).
 - Lighthouse اجرا نشده است؛ وزن صفحه اصلی زیر ۱ مگابایت نگه داشته شده (نقشه ۱۰۹KB، تصاویر WebP، فونت مجموعاً ~۲۰۰KB).
 - دامنه `example.com` جای‌نگهدار است.
+- بخش «درباره من» و «نظر کارفرمایان» با داده تستی نوشته شده‌اند و باید با اطلاعات واقعی و اجازه کتبی افراد جایگزین شوند.
+- آمار بازدید خاموش است تا حساب کارفرما ساخته شود.
 
 فونت وزیرمتن با مجوز OFL ارائه می‌شود.

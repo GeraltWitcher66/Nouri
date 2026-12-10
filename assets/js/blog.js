@@ -217,6 +217,9 @@ async function initPost() {
   const title = `${post.title} | دکتر یوسف نوری`;
 
   document.title = title;
+  document.dispatchEvent(
+    new CustomEvent("noori:track", { detail: { name: "post_open", props: { slug } } })
+  );
   const setMeta = (selector, attr, value) => {
     const el = document.querySelector(selector);
     if (el) el.setAttribute(attr, value);

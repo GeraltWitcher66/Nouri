@@ -62,12 +62,17 @@
 
     <nav class="main-nav" aria-label="ناوبری اصلی">
       <a href="#expertise" data-section>حوزه‌های تخصصی</a>
+      <a href="#about" data-section>درباره</a>
       <a href="#clients" data-section>مشتریان</a>
       <a href="blog/">مقالات</a>
       <a href="#contact" data-section>تماس</a>
     </nav>
 
     <div class="header-actions">
+      <a class="header-cta" href="#contact" data-track="cta_header">
+        <span class="header-cta__full">درخواست مشاوره</span>
+        <span class="header-cta__short">مشاوره</span>
+      </a>
       <button class="lang-pill" id="lang-pill" type="button" aria-disabled="true">
         <span aria-hidden="true">FA | EN</span>
         <span class="visually-hidden">نسخه انگلیسی</span>
@@ -94,6 +99,7 @@
     </button>
   </div>
   <a href="#expertise">حوزه‌های تخصصی</a>
+  <a href="#about">درباره</a>
   <a href="#clients">مشتریان</a>
   <a href="blog/">مقالات</a>
   <a href="#contact">تماس</a>
@@ -118,8 +124,8 @@
           <li>مشاوره استراتژیک برای نهادها و سازمان‌های ملی و بین‌المللی</li>
         </ul>
         <div class="hero__actions">
-          <a class="btn btn--primary" href="#expertise">حوزه‌های تخصصی ←</a>
-          <a class="btn btn--ghost" href="#contact">شروع همکاری</a>
+          <a class="btn btn--primary" href="#expertise" data-track="cta_expertise">حوزه‌های تخصصی ←</a>
+          <a class="btn btn--ghost" href="#contact" data-track="cta_contact">شروع همکاری</a>
         </div>
       </div>
 
@@ -157,32 +163,86 @@
         <h2 id="expertise-title">حوزه‌های تخصصی</h2>
         <div class="rule"></div>
       </div>
-      <!-- rows are repeated by main.js from data/expertise.json (Blade: @foreach($expertise)) -->
-      <ul class="expertise__list" id="expertise-list">
-        <li class="dom-row">
-          <h3 class="dom-row__en">AI Strategy &amp; Digital Transformation</h3>
-          <span class="dom-row__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="7" y="7" width="10" height="10" rx="2"/><path d="M10 3v2M14 3v2M10 19v2M14 19v2M3 10h2M3 14h2M19 10h2M19 14h2"/></svg></span>
-          <h3 class="dom-row__fa">هوش مصنوعی و تحول دیجیتال</h3>
+      <!-- cards are repeated by main.js from data/expertise.json (Blade: @foreach($expertise)) -->
+      <ul class="expertise__grid" id="expertise-list">
+        <li class="expertise__item">
+          <a class="dom-card" href="#contact" data-track="expertise_click" data-track-label="1">
+            <span class="dom-card__num" aria-hidden="true">۰۱</span>
+            <span class="dom-card__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="7" y="7" width="10" height="10" rx="2"/><path d="M10 3v2M14 3v2M10 19v2M14 19v2M3 10h2M3 14h2M19 10h2M19 14h2"/></svg></span>
+            <h3 class="dom-card__fa">هوش مصنوعی و تحول دیجیتال</h3>
+            <p class="dom-card__en">AI Strategy &amp; Digital Transformation</p>
+            <p class="dom-card__desc">نقشه راه هوش مصنوعی، حاکمیت داده و بازطراحی فرایندهای سازمانی.</p>
+          </a>
         </li>
-        <li class="dom-row">
-          <h3 class="dom-row__en">Smart Governance &amp; Public Policy</h3>
-          <span class="dom-row__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 10l9-6 9 6"/><path d="M5 10v9M9.5 10v9M14.5 10v9M19 10v9"/><path d="M3 21h18"/></svg></span>
-          <h3 class="dom-row__fa">حکمرانی هوشمند و سیاست‌گذاری</h3>
+        <li class="expertise__item">
+          <a class="dom-card" href="#contact" data-track="expertise_click" data-track-label="2">
+            <span class="dom-card__num" aria-hidden="true">۰۲</span>
+            <span class="dom-card__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 10l9-6 9 6"/><path d="M5 10v9M9.5 10v9M14.5 10v9M19 10v9"/><path d="M3 21h18"/></svg></span>
+            <h3 class="dom-card__fa">حکمرانی هوشمند و سیاست‌گذاری</h3>
+            <p class="dom-card__en">Smart Governance &amp; Public Policy</p>
+            <p class="dom-card__desc">طراحی ساختار تصمیم، سیاست‌گذاری داده‌محور و خدمات هوشمند.</p>
+          </a>
         </li>
-        <li class="dom-row">
-          <h3 class="dom-row__en">Future Economy &amp; Investment</h3>
-          <span class="dom-row__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 4v16h16"/><path d="M8 16l4-6 3 3 5-7"/></svg></span>
-          <h3 class="dom-row__fa">اقتصاد آینده و سرمایه‌گذاری</h3>
+        <li class="expertise__item">
+          <a class="dom-card" href="#contact" data-track="expertise_click" data-track-label="3">
+            <span class="dom-card__num" aria-hidden="true">۰۳</span>
+            <span class="dom-card__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 4v16h16"/><path d="M8 16l4-6 3 3 5-7"/></svg></span>
+            <h3 class="dom-card__fa">اقتصاد آینده و سرمایه‌گذاری</h3>
+            <p class="dom-card__en">Future Economy &amp; Investment</p>
+            <p class="dom-card__desc">مدل‌های سرمایه‌گذاری، زیرساخت دیجیتال و اقتصاد دانش‌بنیان.</p>
+          </a>
         </li>
-        <li class="dom-row">
-          <h3 class="dom-row__en">Smart &amp; Responsible Tourism</h3>
-          <span class="dom-row__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/></svg></span>
-          <h3 class="dom-row__fa">توریسم هوشمند و پایدار</h3>
+        <li class="expertise__item">
+          <a class="dom-card" href="#contact" data-track="expertise_click" data-track-label="4">
+            <span class="dom-card__num" aria-hidden="true">۰۴</span>
+            <span class="dom-card__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/></svg></span>
+            <h3 class="dom-card__fa">توریسم هوشمند و پایدار</h3>
+            <p class="dom-card__en">Smart &amp; Responsible Tourism</p>
+            <p class="dom-card__desc">تجربه یکپارچه گردشگر، داده مقصد و اقتصاد محلی پایدار.</p>
+          </a>
         </li>
       </ul>
     </div>
   </section>
   <!-- /partial:expertise -->
+
+  <!-- partial:about -->
+  <!-- NOTE: sample text for the client preview. Replace with the real CV data. -->
+  <section class="about" id="about" aria-labelledby="about-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">About &amp; Approach</p>
+        <h2 id="about-title">درباره من</h2>
+        <div class="rule"></div>
+      </div>
+
+      <div class="about__grid">
+        <div class="about__portrait" role="img" aria-label="جای تصویر پرتره دکتر یوسف نوری">
+          <span class="about__monogram" aria-hidden="true">ین</span>
+          <span class="about__portrait-note">جای تصویر پرتره</span>
+        </div>
+
+        <div class="about__body">
+          <p class="about__lead">بیش از ۱۸ سال است که در مرز میان سیاست‌گذاری و فناوری کار می‌کنم؛ از نوشتن سندهای ملی هوش مصنوعی تا راه‌اندازی دفاتر تحول دیجیتال در سازمان‌های بزرگ.</p>
+          <p>با تیم‌های دولتی، شرکت‌های خصوصی و نهادهای بین‌المللی کار می‌کنم. روش کارم روشن است: شناخت داده و واقعیت سازمان، طراحی سناریو، آزمون در مقیاس کوچک، سپس گسترش.</p>
+          <ul class="about__points">
+            <li>سیاست‌گذاری بر پایه شواهد و داده، نه شعار</li>
+            <li>اجرای گام‌به‌گام با سنجه‌های قابل اندازه‌گیری</li>
+            <li>همراهی تا رسیدن به نتیجه، نه فقط تحویل گزارش</li>
+          </ul>
+          <a class="btn btn--primary" href="#contact" data-track="cta_about">درخواست جلسه مشاوره</a>
+        </div>
+      </div>
+
+      <ul class="about__stats">
+        <li class="about__stat"><strong>۱۸</strong><span>سال تجربه اجرایی</span></li>
+        <li class="about__stat"><strong>۴۰+</strong><span>پروژه ملی و سازمانی</span></li>
+        <li class="about__stat"><strong>۱۲</strong><span>استان در پروژه‌های میدانی</span></li>
+        <li class="about__stat"><strong>۶</strong><span>همکاری بین‌المللی</span></li>
+      </ul>
+    </div>
+  </section>
+  <!-- /partial:about -->
 
   <!-- partial:clients -->
   <section class="clients" id="clients" aria-labelledby="clients-title">
@@ -201,57 +261,108 @@
   </section>
   <!-- /partial:clients -->
 
+  <!-- partial:voices -->
+  <!-- NOTE: sample testimonials for the client preview. Replace with real quotes and permission. -->
+  <section class="voices" id="voices" aria-labelledby="voices-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Client Voices</p>
+        <h2 id="voices-title">نظر کارفرمایان</h2>
+        <div class="rule"></div>
+      </div>
+
+      <div class="voices__grid">
+        <figure class="voice">
+          <span class="voice__mark" aria-hidden="true">”</span>
+          <blockquote class="voice__quote">مسیر تحول دیجیتال ما در سه ماه از سند به اجرا رسید. تیم ما برای اولین بار سنجه‌های روشن داشت.</blockquote>
+          <figcaption class="voice__who">
+            <span class="voice__avatar" aria-hidden="true">مر</span>
+            <span>
+              <span class="voice__name">دکتر مینا رستگار</span>
+              <span class="voice__role">معاون برنامه‌ریزی، گروه صنعتی آرمان‌گستر</span>
+            </span>
+          </figcaption>
+        </figure>
+
+        <figure class="voice">
+          <span class="voice__mark" aria-hidden="true">”</span>
+          <blockquote class="voice__quote">جلسه‌های مشاوره کوتاه و دقیق بود. هر جلسه یک تصمیم اجرایی داشت، نه یک فهرست آرزو.</blockquote>
+          <figcaption class="voice__who">
+            <span class="voice__avatar" aria-hidden="true">عص</span>
+            <span>
+              <span class="voice__name">علی صداقت</span>
+              <span class="voice__role">مدیرعامل، داده‌کاوان</span>
+            </span>
+          </figcaption>
+        </figure>
+
+        <figure class="voice">
+          <span class="voice__mark" aria-hidden="true">”</span>
+          <blockquote class="voice__quote">برای پروژه گردشگری هوشمند، داده‌های پراکنده ما را به یک مدل تصمیم واحد تبدیل کرد.</blockquote>
+          <figcaption class="voice__who">
+            <span class="voice__avatar" aria-hidden="true">سک</span>
+            <span>
+              <span class="voice__name">سمیرا کیانی</span>
+              <span class="voice__role">مدیر تحول دیجیتال، کیمیا‌تک</span>
+            </span>
+          </figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+  <!-- /partial:voices -->
+
   <!-- partial:contact -->
   <section class="contact" id="contact" aria-labelledby="contact-title">
     <div class="wrap contact__rails">
       <div class="contact__card">
+        <span class="contact__accent" aria-hidden="true"></span>
         <div class="contact__head">
           <p class="eyebrow">Get in Touch</p>
           <h2 id="contact-title">ارتباط با ما</h2>
-          <p>برای هماهنگی جلسه مشاوره و همکاری‌های استراتژیک، فرم زیر را تکمیل کنید.</p>
+          <p>برای هماهنگی جلسه مشاوره، فرم زیر را پر کنید. در نخستین فرصت پاسخ می‌دهیم.</p>
         </div>
 
         <!-- The form is a mock in preview. contact.js has the Laravel contract. -->
         <form class="form" id="contact-form" novalidate>
           <!-- step 1 -->
           <div class="form-step" id="step-form">
-            <div class="form__grid">
+            <div class="form__row">
               <div class="field" data-field="name">
-                <label for="field-name">نام و نام خانوادگی *</label>
+                <label for="field-name">نام و نام خانوادگی <span class="req" aria-hidden="true">*</span></label>
                 <input id="field-name" name="name" type="text" autocomplete="name"
-                       placeholder="مثلاً سارا محمدی" required aria-describedby="err-name">
+                       required aria-describedby="err-name">
                 <p class="field__error" id="err-name" aria-live="polite"></p>
               </div>
               <div class="field" data-field="email">
-                <label for="field-email">ایمیل *</label>
+                <label for="field-email">ایمیل <span class="req" aria-hidden="true">*</span></label>
                 <input id="field-email" name="email" type="email" dir="ltr" autocomplete="email"
-                       placeholder="name@domain.com" required aria-describedby="err-email">
+                       required aria-describedby="err-email">
                 <p class="field__error" id="err-email" aria-live="polite"></p>
               </div>
             </div>
 
-            <div class="form__grid">
+            <div class="form__row">
               <div class="field" data-field="phone">
-                <label for="field-phone">شماره تماس (اختیاری)</label>
+                <label for="field-phone">شماره موبایل (اختیاری)</label>
                 <input id="field-phone" name="phone" type="tel" dir="ltr" inputmode="tel"
-                       autocomplete="tel" placeholder="09123456789" aria-describedby="hint-phone err-phone">
-                <p class="field__hint" id="hint-phone">قالب ایرانی: ۰۹۱۲۳۴۵۶۷۸۹ یا +۹۸۹۱۲۳۴۵۶۷۸۹</p>
+                       autocomplete="tel" aria-describedby="err-phone">
                 <p class="field__error" id="err-phone" aria-live="polite"></p>
               </div>
               <div class="field" data-field="organization">
-                <label for="field-organization">شرکت یا سازمان (اختیاری)</label>
+                <label for="field-organization">نام شرکت یا سازمان (اختیاری)</label>
                 <input id="field-organization" name="organization" type="text"
-                       autocomplete="organization" placeholder="نام سازمان شما">
+                       autocomplete="organization">
               </div>
             </div>
 
             <div class="field" data-field="message">
-              <label for="field-message">متن پیام *</label>
-              <textarea id="field-message" name="message" rows="5" placeholder="موضوع همکاری و توضیح کوتاه..."
+              <label for="field-message">پیام شما <span class="req" aria-hidden="true">*</span></label>
+              <textarea id="field-message" name="message" rows="5"
                         required aria-describedby="err-message counter-message"></textarea>
-              <div style="display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap">
+              <div class="field__foot">
                 <p class="field__error" id="err-message" aria-live="polite"></p>
-                <p class="field__counter" id="message-counter">۰ از حداقل ۲۰ نویسه</p>
+                <p class="field__counter" id="message-counter">۰ از ۲۰ حرف</p>
               </div>
             </div>
 
@@ -277,7 +388,7 @@
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3.5 7l8.5 6 8.5-6"/></svg>
               </div>
               <h3>ایمیل خود را تأیید کنید</h3>
-              <p>کد ۶ رقمی به <strong id="verify-email">—</strong> ارسال شد. برای جلوگیری از پیام ناخواسته، ایمیل شما باید تأیید شود.</p>
+              <p>کد ۶ رقمی را به <strong id="verify-email">—</strong> فرستادیم. این کد جلوی پیام ناخواسته را می‌گیرد.</p>
               <div class="otp" id="otp" role="group" aria-label="کد تأیید ۶ رقمی">
                 <input type="text" inputmode="numeric" maxlength="1" autocomplete="one-time-code" aria-label="رقم اول">
                 <input type="text" inputmode="numeric" maxlength="1" aria-label="رقم دوم">
@@ -288,7 +399,7 @@
               </div>
               <p class="form__status" id="verify-status" role="status" aria-live="polite"></p>
               <div class="verify__actions">
-                <button class="btn btn--primary" id="verify-btn" type="button">تأیید و ارسال پیام</button>
+                <button class="btn btn--primary" id="verify-btn" type="button">تأیید و ارسال</button>
                 <button class="link-btn" id="resend-btn" type="button" disabled>ارسال مجدد کد</button>
                 <button class="link-btn" id="edit-email" type="button">ویرایش ایمیل</button>
               </div>
@@ -302,14 +413,14 @@
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg>
             </div>
             <h3>پیام شما ثبت شد</h3>
-            <p>ایمیل <strong data-success-email></strong> تأیید شد. پیام شما دریافت شد و در اولین فرصت پاسخ داده می‌شود.</p>
-            <button class="btn btn--ghost" id="new-message" type="button">ارسال پیام تازه</button>
+            <p>ایمیل <strong data-success-email></strong> تأیید شد. پیام شما رسید و به‌زودی پاسخ می‌دهیم.</p>
+            <button class="btn btn--ghost" id="new-message" type="button">ارسال پیام جدید</button>
           </div>
         </form>
 
         <p style="text-align:center;margin-top:18px;font-size:.82rem;color:var(--text-muted)">
-          یا مستقیم ایمیل بزنید:
-          <a data-contact-email href="mailto:info@example.com" dir="ltr" style="color:var(--cyan-ink)">info@example.com</a>
+          یا مستقیم ایمیل بفرستید:
+          <a data-contact-email href="mailto:info@example.com" dir="ltr" style="color:var(--cyan-ink)" data-track="email_click">info@example.com</a>
         </p>
       </div>
     </div>
@@ -336,6 +447,8 @@
         <h2>دسترسی سریع</h2>
         <ul>
           <li><a href="#expertise">حوزه‌های تخصصی</a></li>
+          <li><a href="#about">درباره من</a></li>
+          <li><a href="#voices">نظر کارفرمایان</a></li>
           <li><a href="#clients">مشتریان</a></li>
           <li><a href="blog/">مقالات</a></li>
           <li><a href="#contact">تماس</a></li>
@@ -394,6 +507,7 @@
 }
 </script>
 
+<script type="module" src="assets/js/analytics.js"></script>
 <script type="module" src="assets/js/main.js"></script>
 <script type="module" src="assets/js/contact.js"></script>
 </body>

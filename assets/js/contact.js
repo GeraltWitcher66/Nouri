@@ -26,6 +26,10 @@ const CODE_LENGTH = 6;
 const MOCK_CODE = "123456";
 const RESEND_SECONDS = 60;
 
+/* events go to analytics.js through a plain CustomEvent (no import) */
+const track = (name, props) =>
+  document.dispatchEvent(new CustomEvent("noori:track", { detail: { name, props } }));
+
 /* ---------- transport adapter (preview vs Laravel) ---------- */
 const transport = {
   preview: true,
@@ -125,7 +129,7 @@ function init(formEl) {
   if (msg && counter) {
     const updateCounter = () => {
       const n = msg.value.trim().length;
-      counter.textContent = `${n.toLocaleString("fa-IR")} از حداقل ۲۰ نویسه`;
+      counter.textContent = `${n.toLocaleString("fa-IR")} از ۲۰ حرف`;
     };
     msg.addEventListener("input", updateCounter);
     updateCounter();
@@ -164,17 +168,18 @@ function init(formEl) {
     };
 
     let valid = true;
-    if (data.name.length < 3) { showError("name", "نام را کامل وارد کنید (حداقل ۳ نویسه)."); valid = false; }
+    if (data.name.length < 3) { showError("name", "نام را کامل بنویسید (حداقل ۳ حرف)."); valid = false; }
     if (!isEmail(data.email)) { showError("email", "نشانی ایمیل معتبر نیست."); valid = false; }
     if (data.phone && !isIranPhone(data.phone)) {
       showError("phone", "شماره موبایل ایران را در قالب ۰۹۱۲۳۴۵۶۷۸۹ وارد کنید.");
       valid = false;
     }
     if (data.message.length < 20) {
-      showError("message", "متن پیام باید حداقل ۲۰ نویسه باشد.");
+      showError("message", "پیام باید حداقل ۲۰ حرف باشد.");
       valid = false;
     }
     if (!valid) {
+      track("contact_error");
       setStatus(status, "لطفاً خطاهای مشخص‌شده را برطرف کنید.", "error");
       const firstBad = formEl.querySelector(".has-error input, .has-error textarea");
       if (firstBad) firstBad.focus();
@@ -195,6 +200,7 @@ function init(formEl) {
       }
       currentData = data;
       currentEmail = data.email;
+      track("contact_step1");
       if (verifyEmailLabel) verifyEmailLabel.textContent = currentEmail;
       stepForm.hidden = true;
       stepVerify.hidden = false;
@@ -284,6 +290,7 @@ function init(formEl) {
         setStatus(verifyStatus, res.message || "کد تأیید درست نیست.", "error");
         return;
       }
+      track("contact_sent");
       setStatus(verifyStatus, "");
       stepVerify.hidden = true;
       stepSuccess.hidden = false;
@@ -308,6 +315,7 @@ function init(formEl) {
       const res = await transport.sendCode(currentData);
       if (!res.ok) throw new Error();
       resetOtp();
+      track("contact_resend");
       setStatus(verifyStatus, "کد تازه ارسال شد.", "ok");
       startCountdown();
     } catch (_) {
@@ -328,7 +336,7 @@ function init(formEl) {
   /* success reset */
   document.getElementById("new-message")?.addEventListener("click", () => {
     formEl.reset();
-    if (counter) counter.textContent = "۰ از حداقل ۲۰ نویسه";
+    if (counter) counter.textContent = "۰ از ۲۰ حرف";
     stepSuccess.hidden = true;
     stepForm.hidden = false;
     setStatus(status, "");

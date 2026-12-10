@@ -3,6 +3,7 @@
     "id": 1,
     "title_fa": "هوش مصنوعی و تحول دیجیتال",
     "title_en": "AI Strategy & Digital Transformation",
+    "desc_fa": "نقشه راه هوش مصنوعی، حاکمیت داده و بازطراحی فرایندهای سازمانی.",
     "icon": "chip",
     "url": "#contact",
     "sort_order": 1
@@ -11,6 +12,7 @@
     "id": 2,
     "title_fa": "حکمرانی هوشمند و سیاست‌گذاری",
     "title_en": "Smart Governance & Public Policy",
+    "desc_fa": "طراحی ساختار تصمیم، سیاست‌گذاری داده‌محور و خدمات هوشمند.",
     "icon": "governance",
     "url": "#contact",
     "sort_order": 2
@@ -19,6 +21,7 @@
     "id": 3,
     "title_fa": "اقتصاد آینده و سرمایه‌گذاری",
     "title_en": "Future Economy & Investment",
+    "desc_fa": "مدل‌های سرمایه‌گذاری، زیرساخت دیجیتال و اقتصاد دانش‌بنیان.",
     "icon": "chart",
     "url": "#contact",
     "sort_order": 3
@@ -27,6 +30,7 @@
     "id": 4,
     "title_fa": "توریسم هوشمند و پایدار",
     "title_en": "Smart & Responsible Tourism",
+    "desc_fa": "تجربه یکپارچه گردشگر، داده مقصد و اقتصاد محلی پایدار.",
     "icon": "globe",
     "url": "#contact",
     "sort_order": 4

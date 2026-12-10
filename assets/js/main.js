@@ -238,11 +238,15 @@ async function initExpertise() {
       .sort((a, b) => (a.sort_order || 0) - (b.sort_order || 0))
       .slice(0, 4) // client asked for exactly four rows
       .map(
-        (item) => `
-        <li class="dom-row">
-          <h3 class="dom-row__en">${item.title_en}</h3>
-          <span class="dom-row__icon" aria-hidden="true">${icon(item.icon)}</span>
-          <h3 class="dom-row__fa">${item.title_fa}</h3>
+        (item, i) => `
+        <li class="expertise__item">
+          <a class="dom-card" href="${item.url || "#contact"}" data-track="expertise_click" data-track-label="${item.id}">
+            <span class="dom-card__num" aria-hidden="true">${faDigits(String(i + 1).padStart(2, "0"))}</span>
+            <span class="dom-card__icon" aria-hidden="true">${icon(item.icon)}</span>
+            <h3 class="dom-card__fa">${item.title_fa}</h3>
+            <p class="dom-card__en">${item.title_en}</p>
+            <p class="dom-card__desc">${item.desc_fa || ""}</p>
+          </a>
         </li>`
       )
       .join("");
