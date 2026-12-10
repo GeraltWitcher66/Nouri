@@ -275,16 +275,6 @@ async function initClients() {
   } catch (err) {
     console.warn("[main] clients.json could not be loaded", err);
   }
-
-  const toggle = document.getElementById("marquee-toggle");
-  const marquee = document.getElementById("clients-marquee");
-  if (toggle && marquee) {
-    toggle.addEventListener("click", () => {
-      const paused = marquee.classList.toggle("is-paused");
-      toggle.setAttribute("aria-pressed", String(paused));
-      toggle.textContent = paused ? "پخش حرکت لوگوها" : "توقف حرکت لوگوها";
-    });
-  }
 }
 
 /* ---------- hero hands: separate on scroll (transform only) ---------- */
@@ -297,7 +287,7 @@ function initHands() {
   let target = 0;
   let current = 0;
   let raf = 0;
-  const max = () => Math.min(120, stage.clientWidth * 0.16);
+  const max = () => Math.min(80, stage.clientWidth * 0.14);
 
   const tick = () => {
     current += (target - current) * 0.12;

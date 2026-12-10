@@ -1,4 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 190 40" width="190" height="40" role="img" aria-label="Mehr Water & Energy">
-<g color="#2f8fd8"><g transform="translate(2,2)"><path d="M18 5c6 8 10 12 10 17a10 10 0 11-20 0c0-5 4-9 10-17z" fill="none" stroke="currentColor" stroke-width="2.4"/></g></g>
-<text x="46" y="25" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" letter-spacing=".2" fill="#2f8fd8">Mehr Water & Energy</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 56" width="200" height="56" role="img">
+<title>مهر آب و انرژی</title>
+<rect x="2" y="7" width="44" height="44" rx="12" fill="#c96f1e" fill-opacity=".16" stroke="#c96f1e" stroke-opacity=".3"/>
+<g transform="translate(-2 1)" fill="none" stroke="#c96f1e" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M26 4c9 11 13 18 13 24a13 13 0 01-26 0c0-6 4-13 13-24z"/><path d="M28 22l-8 11h7l-3 10 9-13h-7z"/></g>
+<text x="56" y="37" font-family="Vazirmatn, Tahoma, Segoe UI, sans-serif" font-size="25" font-weight="700" fill="#c96f1e">مهر آب و انرژی</text>
 </svg>

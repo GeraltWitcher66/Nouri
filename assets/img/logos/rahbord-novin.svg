@@ -1,4 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 190 40" width="190" height="40" role="img" aria-label="Rahbord Novin">
-<g color="#c9a227"><g transform="translate(2,2)"><path d="M7 26L27 10M17 10h10v10" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></g></g>
-<text x="46" y="25" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" letter-spacing=".2" fill="#c9a227">Rahbord Novin</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 56" width="200" height="56" role="img">
+<title>راهبرد نوین</title>
+<rect x="2" y="7" width="44" height="44" rx="12" fill="#574fd0" fill-opacity=".16" stroke="#574fd0" stroke-opacity=".3"/>
+<g transform="translate(-2 1)" fill="none" stroke="#574fd0" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M13 9l14 17-14 17"/><path d="M27 9l14 17-14 17" opacity=".55"/></g>
+<text x="56" y="37" font-family="Vazirmatn, Tahoma, Segoe UI, sans-serif" font-size="25" font-weight="700" fill="#574fd0">راهبرد نوین</text>
 </svg>

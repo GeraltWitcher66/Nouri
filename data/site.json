@@ -23,7 +23,7 @@
   },
   "bottomBg": {
     "dark": "assets/img/hands-bg.webp",
-    "light": "assets/img/hands-bg.webp"
+    "light": "assets/img/world-map.svg"
   },
   "contact": {
     "email": "info@example.com",

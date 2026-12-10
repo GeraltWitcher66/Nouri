@@ -293,6 +293,7 @@ async function initPost() {
   headings.forEach((h, i) => {
     h.id = `section-${i + 1}`;
     const li = document.createElement("li");
+    li.dataset.num = faNum(i + 1); // Persian digits in the list marker
     li.innerHTML = `<a href="#${h.id}">${esc(h.textContent)}</a>`;
     tocList.appendChild(li);
   });

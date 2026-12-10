@@ -1,4 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 190 40" width="190" height="40" role="img" aria-label="KimiaTech">
-<g color="#8f6cc4"><g transform="translate(2,2)"><circle cx="18" cy="18" r="5" fill="currentColor"/><ellipse cx="18" cy="18" rx="13" ry="6" fill="none" stroke="currentColor" stroke-width="2" transform="rotate(45 18 18)"/><ellipse cx="18" cy="18" rx="13" ry="6" fill="none" stroke="currentColor" stroke-width="2" transform="rotate(-45 18 18)"/></g></g>
-<text x="46" y="25" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" letter-spacing=".2" fill="#8f6cc4">KimiaTech</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 56" width="200" height="56" role="img">
+<title>کیمیاتک</title>
+<rect x="2" y="7" width="44" height="44" rx="12" fill="#8a55c6" fill-opacity=".16" stroke="#8a55c6" stroke-opacity=".3"/>
+<g transform="translate(-2 1)" fill="none" stroke="#8a55c6" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M26 5l14 8v26l-14 8-14-8V13z"/><circle cx="26" cy="26" r="5"/><path d="M26 5v16M12 13l9.5 5.5M40 13l-9.5 5.5"/></g>
+<text x="56" y="37" font-family="Vazirmatn, Tahoma, Segoe UI, sans-serif" font-size="25" font-weight="700" fill="#8a55c6">کیمیاتک</text>
 </svg>

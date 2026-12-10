@@ -1,4 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 190 40" width="190" height="40" role="img" aria-label="Ofogh Sabz">
-<g color="#3fae70"><g transform="translate(2,2)"><path d="M8 28C8 16 16 8 29 8c0 12-8 20-21 20z" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M8 28L22 14" stroke="currentColor" stroke-width="2.4"/></g></g>
-<text x="46" y="25" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" letter-spacing=".2" fill="#3fae70">Ofogh Sabz</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 56" width="200" height="56" role="img">
+<title>افق سبز</title>
+<rect x="2" y="7" width="44" height="44" rx="12" fill="#22884f" fill-opacity=".16" stroke="#22884f" stroke-opacity=".3"/>
+<g transform="translate(-2 1)" fill="none" stroke="#22884f" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="26" cy="22" r="9"/><path d="M6 38h40"/><path d="M11 46h11M30 46h11"/></g>
+<text x="56" y="37" font-family="Vazirmatn, Tahoma, Segoe UI, sans-serif" font-size="25" font-weight="700" fill="#22884f">افق سبز</text>
 </svg>

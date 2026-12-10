@@ -1,4 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 190 40" width="190" height="40" role="img" aria-label="Simorgh Digital">
-<g color="#d4703c"><g transform="translate(2,2)"><path d="M6 28C6 15 15 7 30 7c-2 12-9 18-18 18" fill="currentColor"/><path d="M10 28c4-6 10-10 16-11" fill="none" stroke="#fff" stroke-opacity=".45" stroke-width="1.6"/></g></g>
-<text x="46" y="25" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" letter-spacing=".2" fill="#d4703c">Simorgh Digital</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 56" width="200" height="56" role="img">
+<title>سیمرغ دیجیتال</title>
+<rect x="2" y="7" width="44" height="44" rx="12" fill="#0b8fb4" fill-opacity=".16" stroke="#0b8fb4" stroke-opacity=".3"/>
+<g transform="translate(-2 1)" fill="none" stroke="#0b8fb4" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M7 44c14-2 23-10 29-23 3 9 9 13 20 15-11 7-27 11-41 9z"/><path d="M20 34c5-2 9-5 11-9"/></g>
+<text x="56" y="37" font-family="Vazirmatn, Tahoma, Segoe UI, sans-serif" font-size="25" font-weight="700" fill="#0b8fb4">سیمرغ دیجیتال</text>
 </svg>
